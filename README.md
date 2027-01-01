@@ -16,14 +16,7 @@
 
 ## Download
 
-Each pack holds all five plugins as VST3 and CLAP, with their PDF manuals and install steps.
-There is no AU or AAX version, so they do not work in Logic Pro, GarageBand or Pro Tools.
-
-| Your system | Download everything | Size |
-|---|---|---|
-| **Windows** 10 and 11, 64-bit | **[ASP-Suite-Windows-x64.zip](https://github.com/cloudsp-audio/analogSimulationProject-suite/releases/latest/download/ASP-Suite-Windows-x64.zip)** | 43 MB |
-| **macOS** 12 or newer, Apple Silicon and Intel | **[ASP-Suite-macOS-universal.zip](https://github.com/cloudsp-audio/analogSimulationProject-suite/releases/latest/download/ASP-Suite-macOS-universal.zip)** | 109 MB |
-| **Linux** Ubuntu 22.04 or similar and newer, 64-bit | **[ASP-Suite-Linux-x64.tar.gz](https://github.com/cloudsp-audio/analogSimulationProject-suite/releases/latest/download/ASP-Suite-Linux-x64.tar.gz)** | 68 MB |
+**[Download](https://cloudsp.gumroad.com/l/aspsuit)** · VST3 and CLAP · Windows, macOS, Linux
 
 No account, no licence key, no installer. Want only one plugin, or want to support the project? Get
 them one by one, for 0 or any price you like, on [Gumroad](https://cloudsp.gumroad.com).
