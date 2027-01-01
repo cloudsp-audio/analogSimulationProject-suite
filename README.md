@@ -71,7 +71,7 @@ find ~/Library/Audio/Plug-Ins -maxdepth 2 -name "ASP*" -exec xattr -dr com.apple
 Every plugin also has factory presets, A/B compare, input and output trims, a dry/wet mix, and
 optional 2x or 4x oversampling, set separately for playback and export.
 
-**[Watch the 30-second tour of all five](videos/asp-suite-tour.mp4)** (picture only, no sound). To hear
+**[Watch the 30-second tour of all five](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/asp-suite-tour.mp4)** (picture only, no sound). To hear
 them, load a plugin on your own track and step through its presets.
 
 ### ASP Pullteq P-A1
@@ -91,7 +91,7 @@ The plain interface:
 
 ![ASP Pullteq P-A1 from the front](images/pullteq-pa1-front.jpg)
 
-Videos (no sound): [front](videos/pullteq-pa1-front.mp4) · [side](videos/pullteq-pa1-hero.mp4)
+Videos (no sound): [front](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/pullteq-pa1-front.mp4) · [side](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/pullteq-pa1-hero.mp4)
 
 </details>
 
@@ -114,7 +114,7 @@ The plain interface:
 
 ![ASP Pullteq M-5E from the front](images/pullteq-m5e-front.jpg)
 
-Videos (no sound): [front](videos/pullteq-m5e-front.mp4) · [side](videos/pullteq-m5e-hero.mp4)
+Videos (no sound): [front](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/pullteq-m5e-front.mp4) · [side](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/pullteq-m5e-hero.mp4)
 
 </details>
 
@@ -137,7 +137,7 @@ The plain interface:
 
 ![ASP LA-AA from the front](images/la-aa-front.jpg)
 
-Videos (no sound): [front](videos/la-aa-front.mp4) · [side](videos/la-aa-hero.mp4)
+Videos (no sound): [front](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/la-aa-front.mp4) · [side](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/la-aa-hero.mp4)
 
 </details>
 
@@ -160,7 +160,7 @@ The plain interface:
 
 ![ASP 1976 from the front](images/1976-front.jpg)
 
-Videos (no sound): [front](videos/1976-front.mp4) · [side](videos/1976-hero.mp4)
+Videos (no sound): [front](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/1976-front.mp4) · [side](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/1976-hero.mp4)
 
 </details>
 
@@ -183,7 +183,7 @@ The plain interface:
 
 ![ASP June-16th Chorus from the front](images/june-16th-front.jpg)
 
-Videos (no sound): [front](videos/june-16th-front.mp4) · [side](videos/june-16th-hero.mp4)
+Videos (no sound): [front](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/june-16th-front.mp4) · [side](https://cloudsp-audio.github.io/analogSimulationProject-suite/videos/june-16th-hero.mp4)
 
 </details>
 
